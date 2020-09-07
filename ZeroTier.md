@@ -1,5 +1,6 @@
 # The Topic
-
+This project looks into the use use of ZeroTier as as a Global Overlay Network. ZeroTier provides open-source software, SDKs as well as other products and services to create and manage virtual software defined networks. The ZeroTier client enables devices such as phones, servers, and computers to connect to each other securely.
 # Overview
-
+Securely managing multiple devices of different types and establishing secure connections is an integral part to preventing breaches. By exploring the ZeroTier software and using it as a way to manage and connect devices is interesting to me and provides a nice project outline.
 ## Description
+Using the ZeroTier network to build an environment and test it as a solution to connect devices on different networks to each other. This project could attempt to look into automation and adding devices to an existing network. This could also lead to setting up and unifying VPNs and VLANs into one simple solution. If it can be done I would also like to look into using ZeroTier to actively monitor networks and allow for real time action on any threats to the security of a network running ZeroTier.
