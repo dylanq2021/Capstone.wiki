@@ -1,5 +1,5 @@
 # This is my Capstone Wiki
 
-## Capstone Topics Ideas
+## Capstone Topic Ideas
 * [[White-Box Switching]]
 * [[ZeroTier]]
