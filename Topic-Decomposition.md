@@ -1,1 +1,1 @@
-![](https://atlas.mindmup.com/2020/09/b90671f0f62d11ea96bbf782563c910f/white_box_switching/index.html)
+[Mindmup](https://atlas.mindmup.com/2020/09/b90671f0f62d11ea96bbf782563c910f/white_box_switching/index.html)
