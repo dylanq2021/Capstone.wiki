@@ -36,7 +36,11 @@ After my initial research of both ONOS and Cumulus Linux, I am leaning towards u
 
 ## Resources
 [Cumulus Linux Site](https://cumulusnetworks.com/products/cumulus-linux/)
+
 [Cumulus Guide](https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux)
+
 [ONOS Site](https://www.opennetworking.org/onos/)
+
 [ONOS GitHub](https://github.com/opennetworkinglab/onos)
+
 [ONOS Documentation](https://wiki.onosproject.org/display/ONOS/ONOS)
