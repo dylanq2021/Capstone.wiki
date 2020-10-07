@@ -2,6 +2,11 @@
 ## Researching & Documenting NOS
 Before I can begin working on physically setting up and testing with white-box switching I need to determine which opensource tools I want to use. Project 1 will be primarily focused on narrowing down which NOS I want to use on the switch. Initial research gave me a two options to look into; ONOS and Cumulus.
 
+## Objectives
+* Research NOS
+* Choose NOS
+* Setup NOS (When applicable)
+
 ## ONOS
 ONOS provides a control plane for a SDN, network management components like switches, as well as software programs to provide communication services to hosts on the network. ONOS can also be used to allow communications to neighboring networks, but for this project I will not be looking into this.
 
