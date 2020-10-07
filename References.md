@@ -11,5 +11,5 @@ A list of sources used for my Capstone project. This list will evolve as I work 
 | | Transport functions for carrier networks using white-box switches
 | [5](references#5) | “Pica8 Extends SDN Leadership with the First OpenFlow 1.5 Implementation for White Box Switching.” Computer Weekly News, 2016. EBSCOhost, search.ebscohost.com/login.aspx?direct=true&db=edsgic&AN=edsgcl.467457784&site=eds-live&scope=site.
 | | Implementing OpenFlow for a white-box switch
-| [6](references#6) | "ONOS Documentation", https://wiki.onosproject.org/display/ONOS/Installing+required+tools
+| [6](references#6) | "ONOS Documentation", https://wiki.onosproject.org/
 | | Configuration for setting up ONOS
