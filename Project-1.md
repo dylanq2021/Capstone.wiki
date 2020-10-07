@@ -21,4 +21,12 @@ ONOS requires 5 ports to be open for functionality:
 * 9876 - intra-cluster communication
 * 6653 - for OpenFlow 
 * 6640 - for OVSDB 
+
 ## Cumulus
+Cumulus is a Linux based network OS which allows for automation, customization, and scalability using web-scale principles. Cumulus Linux also has the ability to use traditional Linux and networking tools such as SNMP, SPAN/ERSPAN, and integrates with monitoring tools such as Collectd, Nagios, and Ganglia. Having a Linux base allows for compatibility with many Linux based software which makes troubleshooting easier.
+
+Signing up for Cumulus allows quick and easy access to a variety of resources and services such as downloads to software packages to their Cloud virtual data center which can be used for testing and exploring use cases for Cumulus Linux.
+
+When looking around on the Cumulus Linux website, I did notice that some features had been locked down since NVIDIA acquisitioned the company. This is something I will have to consider if I move forward using Cumulus because, unlike with ONOS, I am having to spend more time looking for documentation and access to the Cumulus code.
+
+There is ample documentation from the Cumulus website to get started which can be found [here](https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux) and I may test out Cumulus on the bare-metal switch and see how much customizability I have and if there is enough to make a project out of the resources.
