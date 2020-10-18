@@ -39,6 +39,9 @@ There is ample documentation from the Cumulus website to get started which can b
 ## Conclusion
 After my initial research of both ONOS and Cumulus Linux, I am leaning towards using ONOS initially because it is more open-source and I feel that there is more freedom for setting up my own environment. ONOS has an abundance of documentation and looking through the GitHub on it, there is a lot of room to explore new ideas that could be implemented into my final capstone design. Cumulus Linux is open-source, but I feel it is more locked down and is being marked more as a product instead of a tool. I may utilize the cloud virtualization for testing purposes and if I like it, I could switch to using Cumulus Linux as my Capstone project. 
 
+## Update
+Because of hardware availability problems in acquiring a network switch to work with, my initial project is going to have to be altered in some way. My options are to work with virtual equipment in the Cumulus Cloud environment, use a Mininet Emulator, or use Raspberry Pi's to work with OpenFlow.
+
 ## Resources
 [Cumulus Linux Site](https://cumulusnetworks.com/products/cumulus-linux/)
 
