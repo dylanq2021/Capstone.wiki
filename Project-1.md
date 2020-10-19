@@ -42,6 +42,9 @@ After my initial research of both ONOS and Cumulus Linux, I am leaning towards u
 ## Update
 Because of hardware availability problems in acquiring a network switch to work with, my initial project is going to have to be altered in some way. My options are to work with virtual equipment in the Cumulus Cloud environment, use a Mininet Emulator, or use Raspberry Pi's to work with OpenFlow.
 
+## Mininet Emulator
+Mininet is a network emulator which creates a network of virtual hosts, switches, controllers, and links. Mininet hosts run standard Linux network software, and its switches support OpenFlow for highly flexible custom routing and Software-Defined Networking. Because Mininet runs real code and has a real Linux Kernel and network stack, the code developed and tested on Mininet, for an OpenFlow controller, modified switch, or host, can move to a real system with minimal changes for testing, performance evaluation, and deployment.
+
 ## Resources
 [Cumulus Linux Site](https://cumulusnetworks.com/products/cumulus-linux/)
 
@@ -52,3 +55,5 @@ Because of hardware availability problems in acquiring a network switch to work 
 [ONOS GitHub](https://github.com/opennetworkinglab/onos)
 
 [ONOS Documentation](https://wiki.onosproject.org/display/ONOS/ONOS)
+
+[Mininet Emulator Github](https://github.com/mininet/mininet)
