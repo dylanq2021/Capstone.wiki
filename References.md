@@ -11,13 +11,11 @@ A list of sources used for my Capstone project. This list will evolve as I work 
 | | Transport functions for carrier networks using white-box switches
 | [5](references#5) | “Pica8 Extends SDN Leadership with the First OpenFlow 1.5 Implementation for White Box Switching.” Computer Weekly News, 2016. EBSCOhost, search.ebscohost.com/login.aspx?direct=true&db=edsgic&AN=edsgcl.467457784&site=eds-live&scope=site.
 | | Implementing OpenFlow for a white-box switch
-| [6](references#6) | "ONOS Documentation", https://wiki.onosproject.org/
-| | Configuration for setting up ONOS
-| [8](reference#8) | "Cumulus Linux Site", https://cumulusnetworks.com/products/cumulus-linux/
+| [6](reference#6) | "Cumulus Linux Site", https://cumulusnetworks.com/products/cumulus-linux/
 | | Overview of Cumulus Linux
-| [9](reference#9) | "Cumulus Guide:, https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux
+| [7](reference#7) | "Cumulus Guide:, https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux
 | | Documentation for Cumulus Linux
-| [10](reference#10) | "Mininet Emulator", https://github.com/mininet/mininet
+| [8](reference#8) | "Mininet Emulator", https://github.com/mininet/mininet
 | | GitHub configuration for Mininet
-| [11](reference#11) | "Raspberyy Pi's and OpenFlow", https://www.rs-online.com/designspark/software-defined-networking-with-raspberry-pi-openflow-and-zodiac-fx
+| [9](reference#9) | "Raspberyy Pi's and OpenFlow", https://www.rs-online.com/designspark/software-defined-networking-with-raspberry-pi-openflow-and-zodiac-fx
 | | Overview of how to work with Raspberry Pi Zodiak FX and OpenFlow
