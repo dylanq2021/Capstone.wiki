@@ -13,3 +13,11 @@ A list of sources used for my Capstone project. This list will evolve as I work 
 | | Implementing OpenFlow for a white-box switch
 | [6](references#6) | "ONOS Documentation", https://wiki.onosproject.org/
 | | Configuration for setting up ONOS
+| [8](reference#8) | "Cumulus Linux Site", https://cumulusnetworks.com/products/cumulus-linux/
+| | Overview of Cumulus Linux
+| [9](reference#9) | "Cumulus Guide:, https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux
+| | Documentation for Cumulus Linux
+| [10](reference#10) | "Mininet Emulator", https://github.com/mininet/mininet
+| | GitHub configuration for Mininet
+| [11](reference#11) | "Raspberyy Pi's and OpenFlow", https://www.rs-online.com/designspark/software-defined-networking-with-raspberry-pi-openflow-and-zodiac-fx
+| | Overview of how to work with Raspberry Pi Zodiak FX and OpenFlow
