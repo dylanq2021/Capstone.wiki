@@ -45,6 +45,10 @@ Because of hardware availability problems in acquiring a network switch to work 
 ## Mininet Emulator
 Mininet is a network emulator which creates a network of virtual hosts, switches, controllers, and links. Mininet hosts run standard Linux network software, and its switches support OpenFlow for highly flexible custom routing and Software-Defined Networking. Because Mininet runs real code and has a real Linux Kernel and network stack, the code developed and tested on Mininet, for an OpenFlow controller, modified switch, or host, can move to a real system with minimal changes for testing, performance evaluation, and deployment.
 
+## Raspberry Pi's and OpenFlow
+While typical network enterprises use network switches to handle SDN, Raspberry Pi's can be used to test SDN in a smaller environment to determine if SDN is a viable solution. The OpenFlow protocol is developed by the Open Networking Foundation (ONF) and gives remote access to the control plane in switches and routers, which connect to a controller on TCP port 6653. The controller is then able to add, modify and remove packet matching rules and actions. Zodiak FX is a 4-port 10/100M Ethernet switch that can be used for SDN experimentation at an affordable price.
+
+
 ## Resources
 [Cumulus Linux Site](https://cumulusnetworks.com/products/cumulus-linux/)
 
@@ -57,3 +61,5 @@ Mininet is a network emulator which creates a network of virtual hosts, switches
 [ONOS Documentation](https://wiki.onosproject.org/display/ONOS/ONOS)
 
 [Mininet Emulator Github](https://github.com/mininet/mininet)
+
+[Raspberry Pi and OpenFlow](https://www.rs-online.com/designspark/software-defined-networking-with-raspberry-pi-openflow-and-zodiac-fx)
