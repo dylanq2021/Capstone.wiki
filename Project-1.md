@@ -7,8 +7,10 @@ Before I can begin working on physically setting up and testing with white-box s
 * Choose NOS
 * Setup NOS (When applicable)
 
-## Milestones
+## Project Plans
 [Project 1 Milestones](https://github.com/dylanq2021/Capstone/projects/1) (Changed since beginning a new project)
+
+[References](https://github.com/dylanq2021/Capstone/wiki/References)
 
 ## ONOS
 ONOS provides a control plane for a SDN, network management components like switches, as well as software programs to provide communication services to hosts on the network. ONOS can also be used to allow communications to neighboring networks, but for this project I will not be looking into this.
