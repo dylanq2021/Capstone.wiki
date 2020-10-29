@@ -18,3 +18,17 @@ and then
 `startx`
 
 stats the GUI.
+
+## Setting up a Network
+For my initial project I will be setting up an environment with 3 hosts and a switch which will be running an OpenFlow controller.
+
+Running the command:
+
+ `$ sudo mn --topo single,3 --mac --switch ovsk --controller remote`
+
+This command;
+* Sets up 3 virtual hosts with individual IP addresses
+* Creates a switch in the kernel with 3 ports (will have OpenFlow later)
+* Each host is connected to the switch
+* The MAC address is equal to its IP
+* Allows for configuration of OpenFlow to connect to a remote controller
