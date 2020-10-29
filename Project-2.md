@@ -32,3 +32,24 @@ This command;
 * Each host is connected to the switch
 * The MAC address is equal to its IP
 * Allows for configuration of OpenFlow to connect to a remote controller
+
+## Useful Mininet Commands
+From the Mininet console, the following commands are useful for checking the state of the virtual environment.
+
+To see a list of nodes available, run;
+
+`mininet> nodes` 
+
+To see a list of available commands, run;
+
+`mininet> help`
+
+To run a single command on a node, prepend the command with the name of the node. For example;
+
+`mininet> h1 ifconfig`
+
+Runs the 'ifconfig' command on host 1.
+
+To watch debugging output run the command:
+
+`mininet> xterm h1 h2`
