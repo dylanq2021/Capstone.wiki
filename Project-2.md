@@ -5,9 +5,9 @@ The default login for the emulator is:
 * User: mininet
 * Password: mininet
 
-To confirm network connectivity running `ifconfig -a` shows all the interfaces and their corresponding addresses
+To confirm network connectivity running `ifconfig -a` shows all the interfaces and their corresponding addresses.
 
-If there is no IP address assigned, running `sudo dhclient ethX` where is 'X' is the interface name
+If there is no IP address assigned, running `sudo dhclient ethX` where is 'X' is the interface name.
 
 Mininet Emulator also has a GUI. Runn the command:
 
