@@ -53,3 +53,14 @@ Runs the 'ifconfig' command on host 1.
 To watch debugging output run the command:
 
 `mininet> xterm h1 h2`
+
+## ovs-ofctl
+`ovs-ofctl` is a utility that comes with Open vSwitch and it is used to control and visualize the flow table on a switch. This tool will be useful for debugging communications between different nodes passing through a switch. Creating another terminal on and running the command:
+
+` $ sudo ovs-ofctl show s1`
+
+This command pulls up the flow table of the switch and shows any active ports and connections. 
+
+The command:
+
+` $ sudo ovs-ofctl dump-flows s1` shows any connections that have gone through the switch interfaces. This includes the source and destination address within the network.
