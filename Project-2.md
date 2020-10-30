@@ -66,3 +66,8 @@ The command:
 ` $ sudo ovs-ofctl dump-flows s1` 
 
 shows any connections that have gone through the switch interfaces. This includes the source and destination address within the network.
+
+## Resources
+[OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki)
+
+[Mininet Documentation](http://mininet.org/walkthrough/)
