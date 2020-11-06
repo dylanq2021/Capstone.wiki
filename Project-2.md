@@ -67,6 +67,13 @@ The command:
 
 shows any connections that have gone through the switch interfaces. This includes the source and destination address within the network.
 
+## Wireshark
+Mininet Emulator includes the OpenFlow Wireshark dissector pre-installed. This can be used to watch OpenFlow protocol messages. Wireshark can be run by entering the command:
+
+`$ sudo wireshark &`
+
+In the menu bar click on Capture -> Interfaces -> Start next to the loopback interface. To set up for the OpenFlow control traffic, type 'of' in the filter box. Press apply the filter to all traffic.
+
 ## Resources
 [OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki)
 
