@@ -74,6 +74,38 @@ Mininet Emulator includes the OpenFlow Wireshark dissector pre-installed. This c
 
 In the menu bar click on Capture -> Interfaces -> Start next to the loopback interface. To set up for the OpenFlow control traffic, type 'of' in the filter box. Press apply the filter to all traffic.
 
+## Creating a Switch
+The first step is to set up a controller platform based on whichever programming language is most comfortable for you. The options are Java (Beacon, Floodlight), Python (POX, Ryu, NOX), or Ruby (Trema). For my project I will be working with Python POX.
+
+POX is a Python-based SDN controller platform which is focused on research and education. More details can be found on [the POX wiki](https://noxrepo.github.io/pox-doc/html/).
+
+**NOTE:** if there is another reference controller running from before it must be stopped.
+
+`$ sudo killall controller`
+
+The following commands should also be used to restart Mininet to ensure there is nothing else running in the background and to get a new kernel switch.
+
+`$ sudo mn -c`
+
+`$ sudo mn --topo single,3 --mac --controller remote --switch ovsk`
+
+If POX is not installed, or if you want another version of POX, it can be downloaded from the POX GitHub repository.
+
+`$ git clone http://github.com/noxrepo/pox`
+
+`$ cd pox`
+
+A basic hub example can be run using:
+
+`$./pox.py log.level --DEBUG misc.of_tutorial`
+
+Once the message:
+INFO:openflow.of_01:[Con 1/1] Connected to 00-00-00-00-00-01
+
+DEBUG:misc.of_tutorial:Controlling [00-00-00-00-00-01 1]
+
+Is displayed, OpenFlow has connected to the switch and a basic OpenFlow switch has been created.
+
 ## Resources
 [OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki)
 
