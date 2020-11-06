@@ -108,6 +108,8 @@ DEBUG:misc.of_tutorial:Controlling [00-00-00-00-00-01 1]
 Is displayed, OpenFlow has connected to the switch and a basic OpenFlow switch has been created.
 
 ## Resources
-[OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki)
-
 [Mininet Documentation](http://mininet.org/walkthrough/)
+
+[POX Wiki](https://noxrepo.github.io/pox-doc/html/)
+
+[OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki)
