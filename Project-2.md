@@ -100,6 +100,7 @@ A basic hub example can be run using:
 `$./pox.py log.level --DEBUG misc.of_tutorial`
 
 Once the message:
+
 INFO:openflow.of_01:[Con 1/1] Connected to 00-00-00-00-00-01
 
 DEBUG:misc.of_tutorial:Controlling [00-00-00-00-00-01 1]
