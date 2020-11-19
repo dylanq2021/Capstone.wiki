@@ -107,6 +107,21 @@ DEBUG:misc.of_tutorial:Controlling [00-00-00-00-00-01 1]
 
 Is displayed, OpenFlow has connected to the switch and a basic OpenFlow switch has been created.
 
+## Verify Hub Behavior with tcpdump
+With the hosts being able to ping each other and see the same traffic, this is the traffic that moves through a hub. This can be visualized by creating xterms for each host and view the traffic going through each one. To set up three terms run the command:
+
+`mininet> xterm h1 h2 h3`
+
+This will bring up an xterm window for each host. In the xterms for h2 and h3, run `tcpdump` to print packets seen by the host:
+
+`tcpdump -XX -n -i h2-eth0`
+
+`tcpdump -XX -n -i h3-eth0`
+
+In the xterm for h1 send a ping command:
+
+`ping -c1 10.0.0.2`
+
 ## Resources
 [Mininet Documentation](http://mininet.org/walkthrough/)
 
