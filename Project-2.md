@@ -1,11 +1,12 @@
 # Project 2
+Project 2 is focused on getting familiar with Mininet Emulator and discovering how to set up an environment in which to set up white-box switching. The goal is to learn basic commands and determine which will be the best route to take for the next steps in my project. This project was also involved in determining what I want to use for my controller. I am planning on working with POX using the Python scripting programming language to set up my switch configurations.
 
 ## Objectives
 * Setup Mininet Emulator
 * Setup test environment
 * Configure a switch
 * Setup hosts
-* Setup monitoring
+* Set up monitoring
 
 ## Project Resources
 [Project Board](https://github.com/dylanq2021/Capstone/projects/1)
