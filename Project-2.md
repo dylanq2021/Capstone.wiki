@@ -67,6 +67,14 @@ The command:
 
 shows any connections that have gone through the switch interfaces. This includes the source and destination address within the network.
 
+To allow hosts to communicate with each other, a flow table needs to be configured on the switch because any traffic going to the switch stays there unless the switch knows what to do with the packets. As a root user, use the commands:
+
+`# ovs-ofctl add-flow s1 in_port=1,actions=output:2`
+ 
+`# ovs-ofctl add-flow s1 in_port=2,actions=output:1`
+
+This forwards packets coming from port 1 to port 2 and vice-versa. 
+
 ## Wireshark
 Mininet Emulator includes the OpenFlow Wireshark dissector pre-installed. This can be used to watch OpenFlow protocol messages. Wireshark can be run by entering the command:
 
