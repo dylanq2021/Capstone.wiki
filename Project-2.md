@@ -17,6 +17,21 @@ Project 2 is focused on getting familiar with Mininet Emulator and discovering h
 
 # Documentation
 
+## Development Tools
+These are the tools that I will be using as I work with Mininet in Project 2.
+* **VirtualBox** console terminal: connects to OpenFlowTutorial. This is the one created when you started up the VM. You can't copy and paste from this tutorial page to the console terminal, so it's a bit of a pain. Minimize this NOW, if you haven't already done so. Once you've used it to set up networking, it won't be needed.
+* **SSH** terminal: connects to OpenFlowTutorial. Created by using putty on Windows or SSH on OS X / Linux, as described in the previous section. Copy and paste should work on this terminal.
+* **xterm** terminal: connects to a host in the virtual network. Created in the next section when you start up the virtual network. Will be labeled at the top with the name of the host.
+
+The following tools are incorporated with OpenFlow:
+* **OpenFlow Controller**: sits above the OpenFlow interface. The OpenFlow reference distribution includes a controller that acts as an Ethernet learning switch in combination with an OpenFlow switch.
+* **OpenFlow Switch**: sits below the OpenFlow interface. The OpenFlow reference distribution includes a user-space software switch.
+* **ovs-ofctl**: command-line utility that sends quick OpenFlow messages, useful for viewing switch port and flow stats or manually inserting flow entries.
+* Wireshark: general (non-OF-specific) graphical utility for viewing packets. The OpenFlow reference distribution includes a Wireshark dissector, which parses OpenFlow messages sent to the OpenFlow default port (6633) in a conveniently readable way.
+* **iperf**: general command-line utility for testing the speed of a single TCP connection.
+* **Mininet**: network emulation platform. Mininet creates a virtual OpenFlow network - controller, switches, hosts, and links - on a single real or virtual machine. More Mininet details can be found at the Mininet web page.
+* **cbench**: utility for testing the flow setup rate of OpenFlow controllers.
+
 ## Setting Up Mininet Emulator
 I set up Mininet in VMWare Workstation using a pre-built image from [here](http://mininet.org/download/)
 
