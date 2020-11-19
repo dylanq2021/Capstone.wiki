@@ -1,3 +1,19 @@
+# Project 2
+
+## Objectives
+* Setup Mininet Emulator
+* Setup test environment
+* Configure a switch
+* Setup hosts
+* Setup monitoring
+
+## Project Resources
+[Project Board](https://github.com/dylanq2021/Capstone/projects/1)
+
+[[References]]
+
+[Project 2 Demo](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e6344fca-0396-4748-988e-ac780104583e)
+
 ## Setting Up Mininet Emulator
 I set up Mininet in VMWare Workstation using a pre-built image from [here](http://mininet.org/download/)
 
