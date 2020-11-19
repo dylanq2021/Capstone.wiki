@@ -15,7 +15,7 @@ Project 2 is focused on getting familiar with Mininet Emulator and discovering h
 
 [Project 2 Demo](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e6344fca-0396-4748-988e-ac780104583e)
 
-#Documentation
+# Documentation
 
 ## Setting Up Mininet Emulator
 I set up Mininet in VMWare Workstation using a pre-built image from [here](http://mininet.org/download/)
