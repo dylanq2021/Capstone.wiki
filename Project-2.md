@@ -149,6 +149,9 @@ In the xterm for h1 send a ping command:
 
 `ping -c1 10.0.0.2`
 
+## Reflections and Next Steps
+Project 2 went smoothly and there were not many issues that came up as I worked with Mininet. The biggest issue I came upon was remembering to set up the flow table on the switch between the hosts. As I move forward with my project, I will be working on the switch configuration, as well as implementing monitoring with SDN as best I can.
+
 ## Resources
 [Mininet Documentation](http://mininet.org/walkthrough/)
 
