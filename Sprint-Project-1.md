@@ -7,3 +7,4 @@ My first sprint project goal is to set up the SDN platform switch controller wit
 * Test the controller
 
 ## Discrete Tasks
+[Task 1](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
