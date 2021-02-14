@@ -19,6 +19,7 @@ Some areas that I can look into using Software Defined Networking include
 
 # Capstone Implementation Weekly Reflections
 ### [[Week 1]]
+### [[Week 2]]
 
 # Links
 ### [[Abstract]]
