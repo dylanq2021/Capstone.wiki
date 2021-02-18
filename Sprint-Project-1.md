@@ -10,4 +10,4 @@ My first sprint project goal is to set up the SDN platform switch controller wit
 [Task 1](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
 
 ## Script
-of_tutorial.py
+[[of_tutorial.py]]
