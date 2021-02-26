@@ -16,6 +16,7 @@ Some areas that I can look into using Software Defined Networking include
 
 # Sprint Projects
 ### [[Sprint Project 1]]
+### [[Sprint Project 2]]
 
 # Capstone Implementation Weekly Reflections
 ### [[Week 1]]
