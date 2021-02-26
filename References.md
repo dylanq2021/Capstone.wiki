@@ -21,3 +21,4 @@ A list of sources used for my Capstone project. This list will evolve as I work 
 | | Overview of how to work with Raspberry Pi Zodiak FX and OpenFlow
 | [10](reference#10) | SDxCentral Studios. “What Is White Box Switching & White Box Switches (& Are They SDN Switches)?” SDxCentral, 15 Jan. 2014, www.sdxcentral.com/data-center/bare-metal/white-box/definitions/what-is-white-box-networking/.
 | [11](reference#11) | Admin, Author. “A Guide for You to Know Bare Metal Switch.” Fiber Optical Networking, 8	      Dec. 2018, www.fiber-optical-networking.com/guide-bare-metal-switch.html.
+| [12](reference#12) | "Mininet and onos.py workflow" https://wiki.onosproject.org/display/ONOS/Mininet+and+onos.py+workflow
