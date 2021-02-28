@@ -31,5 +31,10 @@ After ONOS starts and connects to the switches, a customized mininet CLI prompt 
 
 Commands can now be run from both ONOS and mininet. For example, pingall is a mininet command andonos:apps or onos:balance-masters is an ONOS CLI command. The ONOS GUI can also be accessed by installing a GUI such as lxde (sudo apt-get install lxde) and then running a web browser directed at the IP address of the ONOS node. The default address will be be http://192.168.123.1:8181/onos/ui
 
+### ONOS debugging option
+ONOS debugger mode can be started with a node by running the command with a 'debug=True' option added:
+
+`sudo mn --custom onos.py --controller onos,3,debug=True --topo torus,4,4`
+
 ## References
 [[References]]
