@@ -2,7 +2,7 @@
 This week was spent conducting additional research on ONOS and implementing it with Mininet and getting ONOS setup. There are a variety of resources available for this and most of the documentation is up to date. 
 
 ### Issues encountered and how you addressed them
-No issues currently, ONOS initial installs and setup were clean and aee ready for additional configuration.
+No issues currently, ONOS initial installs and setup were clean and are ready for additional configuration.
 
 ### Skills acquired or strengthened and lessons learned
 Setting up an initial OS within a virtual environment.
