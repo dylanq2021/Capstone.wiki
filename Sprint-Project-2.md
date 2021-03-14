@@ -1,5 +1,9 @@
 ## Deliverable Statement
 My second sprint project is focused on setting up ONOS (Open Network Operating System) on my Mininet Emulator. Setting up ONOS will allow me to setup workflow for my flow tables more easily, as well as allowing for more refined options for managing and controlling my virtual network.
+
+****UPDATE****
+After some ONOS crashes and broken configurations in conjunction with my Mininet environment not translating, I have decided to move away from ONOS and instead will be working with OpenDaylight to monitor my Mininet emulator environment.
+[[New Sprint Project 2]]
 ## Objectives
 * Setup onons.py
 * Configure onos.py
