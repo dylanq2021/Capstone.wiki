@@ -3,6 +3,7 @@ My second sprint project is focused on setting up ONOS (Open Network Operating S
 
 ****UPDATE****
 After some ONOS crashes and broken configurations in conjunction with my Mininet environment not translating, I have decided to move away from ONOS and instead will be working with OpenDaylight to monitor my Mininet emulator environment.
+
 [[New Sprint Project 2]]
 ## Objectives
 * Setup onons.py
