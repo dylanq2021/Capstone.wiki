@@ -8,6 +8,7 @@ Sprint project 3 will wrap up the unfinished aspects of sprint project 2, then I
   * Load balancer
   * Traffic control polocies
   * Avaialability & Redundancy
+* Setup Project Floodlight
 
 ## Discrete Tasks
 [Tasks](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
