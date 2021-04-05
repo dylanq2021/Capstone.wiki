@@ -29,6 +29,7 @@ Some areas that I can look into using Software Defined Networking include
 ### [[Week 6]]
 ### [[Week 7]]
 ### [[Week 8]]
+### [[Week 9]]
 
 # Links
 ### [[Abstract]]
