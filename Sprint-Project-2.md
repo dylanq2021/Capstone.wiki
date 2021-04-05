@@ -13,6 +13,9 @@ After some ONOS crashes and broken configurations in conjunction with my Mininet
 ## Discrete Tasks
 [Tasks](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
 
+## Video
+[Sprint 3 Report](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3675c91a-28ac-4453-8a39-ad01000036c9)
+
 ## Documentation
 ### onos.py Prerequisites
 ONOS Java processes consume large amounts of memory. It is recommended to allocate 2-4 GB or more of RAM for each ONOS node. For my build, I have allocated 4 GB.
