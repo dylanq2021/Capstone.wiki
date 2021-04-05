@@ -17,6 +17,11 @@ Sprint project 3 will wrap up the unfinished aspects of sprint project 2, then I
 [Sprint 3 Report](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3675c91a-28ac-4453-8a39-ad01000036c9)
 
 ## Documentation
+After continued troubleshooting with OpenDaylight even after resorting back to an older version, compatibility with Mininet kept throwing new errors so I decided to work with project floodlight which has more up-to-date documentation. 
+
+## What is Project Floodlight
+Project Floodlight is an open-source OpenFlow controller that is designed to work with switches, routers, virtual switches, and access points. Floodlight also has its own pre-built VM which includes the controller, IDE, and other tools needed to use Floodlight. 
+
 ### Prerequisites
 * Favorite Linux platform
 * Java development kit
