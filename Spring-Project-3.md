@@ -13,6 +13,9 @@ Sprint project 3 will wrap up the unfinished aspects of sprint project 2, then I
 ## Discrete Tasks
 [Tasks](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
 
+## Video
+[Sprint 3 Report](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3675c91a-28ac-4453-8a39-ad01000036c9)
+
 ## Documentation
 ### Prerequisites
 * Favorite Linux platform
@@ -88,3 +91,6 @@ The GUI provides read and write access to the controller, meaning it allows one 
 The GUI can be accessed by pointing your favorite browser to the following URL:
 
 http://<controller-ip>:8080/ui/index.html
+
+## References
+[[References]]
