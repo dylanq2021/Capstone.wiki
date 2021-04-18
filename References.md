@@ -13,7 +13,7 @@ A list of sources used for my Capstone project. This list will evolve as I work 
 | | Implementing OpenFlow for a white-box switch
 | [6](reference#6) | "Cumulus Linux Site", https://cumulusnetworks.com/products/cumulus-linux/
 | | Overview of Cumulus Linux
-| [7](reference#7) | "Cumulus Guide:, https://cumulusnetworks.com/learn/resources/guides/securing-cumulus-linux
+| [7](reference#7) | "SDN Loadbalancer, https://github.com/nayanseth/sdn-loadbalancing
 | | Documentation for Cumulus Linux
 | [8](reference#8) | "Mininet Emulator", https://github.com/mininet/mininet
 | | GitHub configuration for Mininet
