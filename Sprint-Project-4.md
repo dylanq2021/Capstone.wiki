@@ -13,7 +13,10 @@ My final sprint project is getting familiar and antiquated with small SDN projec
 
 ## Load Balancer
 The loadbalancer is designed to be able to find the fastest route to a destination, while at the same time taking into consideration current network loads of any other ongoing communications on the same network that may be taking up bandwidth. The goal is to equally distribute network traffic across all available ports, and establish communications as efficiently as possible.
-[loadbalancer.py](https://github.com/dylanq2021/Capstone/blob/master/loadbalancer.py)
+
+The initial load balancer can be found here: [loadbalancer.py](https://github.com/dylanq2021/Capstone/blob/master/loadbalancer.py)
+
+_**Note:**_ Currently there are some errors with the loadbalancer that need to be fixed.
 
 ## Video
 [Sprint 4 Demo](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=db636f56-9d49-4345-a748-ad150150836d)
