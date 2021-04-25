@@ -12,6 +12,7 @@ My final sprint project is getting familiar and antiquated with small SDN projec
 [Tasks](https://github.com/dylanq2021/Capstone/projects/2#card-51160319)
 
 ## Load Balancer
+The loadbalancer is designed to be able to find the fastest route to a destination, while at the same time taking into consideration current network loads of any other ongoing communications on the same network that may be taking up bandwidth. The goal is to equally distribute network traffic across all available ports, and establish communications as efficiently as possible.
 [loadbalancer.py](https://github.com/dylanq2021/Capstone/blob/master/loadbalancer.py)
 
 ## Video
