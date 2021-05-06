@@ -1,5 +1,2 @@
-# This is my Capstone Wiki
-
-## Capstone Topic Ideas
-* [[White-Box Switching]]
-* [[ZeroTier]]
+# Senior Capstone Project
+[[White-Box Switching]]
