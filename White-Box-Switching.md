@@ -10,6 +10,12 @@ Some areas that I can look into using Software Defined Networking include
 * High Availability and Redundancy
 * Support for Cloud and on-premise hybrid integrations
 
+A note about the layout of this page:
+
+Capstone design projects outline the initial exploration of this project and what I did while deciding what I wanted to work on.
+
+Capstone sprint projects are broken down into 3-week recaps and documentation of what I wanted to accomplish in that timeline.
+
 # Capstone Objectives
 * Research and document Network Operating Systems (NOS)
 * Create and set up a virtual environment to test with
