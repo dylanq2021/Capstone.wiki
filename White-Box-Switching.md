@@ -23,11 +23,11 @@ Some areas that I can look into using Software Defined Networking include
 * Project Floodlight set up and integrated seamlessly with Mininet
 * Loadbalancer created and working at a basic level
 
-# Design
+# Capstone Initial Design Projects
 ### [[Project 1]]
 ### [[Project 2]]
 
-# Sprint Projects
+# Capstone Sprint Projects
 ### [[Sprint Project 1]]
 ### [[Sprint Project 2]]
 ### [[New Sprint Project 2]]
@@ -48,7 +48,7 @@ Some areas that I can look into using Software Defined Networking include
 ### [[Week 11]]
 ### [[Week 12]]
 
-# Links
+# Capstone Links
 ### [[Abstract]]
 ### [[Background and History]]
 ### [[Problem and Purpose]]
