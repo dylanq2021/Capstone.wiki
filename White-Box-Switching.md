@@ -1,14 +1,27 @@
-# The Topic
-The idea of this topic is to test and document the use of White-Box-Switches (aka Bare Metal Switch) and open-source Network Operating Systems (NOS) as an alternative to traditional enterprise network gear from major vendors.
+# About the Project
+The idea of this project is to test and document the use of White-Box-Switches (aka Bare Metal Switch) and open-source Network Operating Systems (NOS) as an alternative to traditional enterprise network gear from major vendors.
 
-# Overview
+# Capstone Overview
 As someone who is interested in networking and working with devices such as switches, combining the two and working on a cost-effective way to learn and explore how to implement an open-source OS is of interest to me.
-## Description
+
 Some areas that I can look into using Software Defined Networking include
 * Enterprise load balancing
 * Dynamic traffic flow policies (e.g. block and redirecting on the fly for security violations or reputation issues)
 * High Availability and Redundancy
 * Support for Cloud and on-premise hybrid integrations
+
+# Capstone Objectives
+* Research and document Network Operating Systems (NOS)
+* Create and set up a virtual environment to test with
+* Work with Software Defined Networking (SDN) platforms and their integration with virtual environments
+* Create SDN projects to explore the versatility of open source projects
+
+# Capstone Outcomes
+* Successfully created and set up a Mininet emulator to host my network and test with
+* Initial SDN platform was created in Python POX for physical hardware
+* OpenDaylight was configured to work with virtual environments
+* Project Floodlight set up and integrated seamlessly with Mininet
+* Loadbalancer created and working at a basic level
 
 # Design
 ### [[Project 1]]
